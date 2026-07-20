@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build artifacts
+build_config/build/
+build_config/*.spec
+# (Opsional) Jika Anda TIDAK ingin mem-push file .exe, hilangkan tanda pagar di bawah ini:
+# bin/
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Log files
+*.log
